@@ -1,35 +1,315 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coming Soon</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-html, body {
-    margin: 0;
-    height: 100%;
-    background: #000;
-}
+  <title>Miriam R. Seoane | Design</title>
 
-body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #fff;
-    font-family: Arial, sans-serif;
-    font-size: 18px;
-    letter-spacing: 0.05em;
-}
-</style>
+  <link rel="stylesheet" href="https://use.typekit.net/lut7oqt.css">
+  <link rel="stylesheet" href="/css/style.css?v=8">
 
-    <!-- FAVICON -->
-<link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg">
-<link rel="icon" type="image/x-icon" href="/img/favicon/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
+  <!-- FAVICON -->
+
+  <link rel="icon" type="image/x-icon" href="/img/favicon/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/favicon/apple-touch-icon.png">
 
 </head>
-<body>
-Coming Soon
+
+<body class="home-page">
+
+  <!-- =========================================
+       HEADER
+  ========================================== -->
+
+  <header class="site-header">
+
+    <div class="site-header-left">
+
+      <a href="/" class="logo">
+        Miriam R. Seoane
+      </a>
+
+      <a href="/Archive/" class="archive-link">
+        Archive
+      </a>
+
+      <button
+        class="about-toggle"
+        id="aboutToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="aboutView"
+      >
+        About
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- =========================================
+       HOME
+  ========================================== -->
+
+  <main class="home">
+
+
+    <!-- =========================================
+         ABOUT
+    ========================================== -->
+
+    <section
+      class="about-overlay"
+      id="aboutView"
+      aria-hidden="true"
+    >
+
+      <div class="about-copy">
+
+        <p>
+          I am an Art Director and Graphic Designer, based in Barcelona.<br>
+          My projects focus on both digital and print design.
+          I am also a lecturer at LCI Barcelona and UOC, where I teach
+          about editorial design.
+        </p>
+
+      </div>
+
+
+      <div class="about-contact">
+
+        <p>
+          <a href="mailto:hola@miriamrseoane.com">
+            Mail: hola@miriamrseoane.com
+          </a>
+        </p>
+
+        <p>
+          <a
+            href="https://www.instagram.com/miriamrseoane"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            IG: @miriamrseoane
+          </a>
+        </p>
+
+        <p>
+          <a
+            href="https://www.linkedin.com/in/mrseoane/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn: Miriam R. Seoane
+          </a>
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SLIDER
+    ========================================== -->
+
+    <div
+      class="background-gallery"
+      aria-label="Selected projects"
+    >
+
+      <!-- PROJECT 01 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/lomos_white_mobile.jpg"
+        >
+
+        <img
+          class="gallery-image active"
+          src="/img/lomos_white.jpg"
+          alt="Book spines"
+          data-credit=""
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 02 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-bookcovers-02.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/BookCovers/Home-Desktop-Orwell.jpg"
+          alt="Dentro de la ballena - George Orwell"
+          data-credit="Dentro de la ballena - George Orwell - Ariel"
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 03 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-intrepida-01.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/AustralIntrepida/home-desktop-intrepida-01.jpg"
+          alt="Austral Intrépida Collection"
+          data-credit="Austral Intrépida Collection"
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 04 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-bookcovers-01.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/BookCovers/home-desktop-bookcovers-01.webp"
+          alt="Contraataque a los 30 - Won-pyung Sohn"
+          data-credit="Contraataque a los 30 - Won-pyung Sohn · Illustration: @ Hsiao-ron Cheng"
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 05 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-intrepida-02.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/AustralIntrepida/home-desktop-intrepida-02.jpg"
+          alt="Project 05"
+          data-credit="Austral Intrépida Collection"
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 06 -->
+
+      <img
+        class="gallery-image"
+        src="/img/project-06.jpg"
+        alt="Project 06"
+        data-credit=""
+      >
+
+
+      <!-- PROJECT 07 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-bookcovers-03.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/BookCovers/home-desktop-bookcovers-03.jpg"
+          alt="El derecho a las cosas bellas"
+          data-credit="El derecho a las cosas bellas - Juan Evaristo Valls Boix · Illustration: © Marta Cartu"
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 08 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-bibliotecasavater-01.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/BFS/home-desktop-bibliotecasavater-01.jpg"
+          alt="Biblioteca Fernando Savater"
+          data-credit="Biblioteca Fernando Savater - Illustrations: © Anthony Zinonos"
+        >
+
+      </picture>
+
+
+      <!-- PROJECT 09 -->
+
+      <picture>
+
+        <source
+          media="(max-width: 768px)"
+          srcset="/img/mobile/home-mobile-mar-aceite.jpg"
+        >
+
+        <img
+          class="gallery-image"
+          src="/img/BookCovers/home-desktop-mar-aceite.jpg"
+          alt="Un mar de oro verde"
+          data-credit="Illustration: Un mar de oro verde"
+        >
+
+      </picture>
+
+
+    </div>
+
+  </main>
+
+
+  <!-- =========================================
+       FOOTER
+  ========================================== -->
+
+  <footer class="site-footer">
+
+    <p class="gallery-credit"></p>
+
+    <p class="gallery-counter">
+      01 / 09
+    </p>
+
+  </footer>
+
+
+  <!-- =========================================
+       JAVASCRIPT
+  ========================================== -->
+
+  <script src="/js/slider.js?v=8"></script>
+
 </body>
 </html>
